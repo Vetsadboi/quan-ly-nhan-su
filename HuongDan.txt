@@ -1,0 +1,25 @@
+HUONG DAN CHAY QUANLYNHANSU
+
+1. Mo SQL Server Management Studio 2014.
+2. Mo file Database_QuanLyNhanSu.sql va Execute (F5).
+3. Mo file QuanLyNhanSu.csproj bang Visual Studio 2015.
+4. Mo Db.cs va sua ConnectionString cho dung ten SQL Server tren may.
+
+Vi du:
+- SQL Server Express: Data Source=.\SQLEXPRESS;Initial Catalog=QuanLyNhanSu;Integrated Security=True
+- SQL Server default instance: Data Source=.;Initial Catalog=QuanLyNhanSu;Integrated Security=True
+- SQL Server co ten may/instance: Data Source=TENMAY\TENINSTANCE;Initial Catalog=QuanLyNhanSu;Integrated Security=True
+
+5. Build > Build Solution, sau do nhan F5.
+
+TAI KHOAN DEMO
+- Quan ly: admin / admin123
+- Nhan vien: nhanvien / staff123
+
+LUU Y
+- Mat khau demo dang luu dang van ban de don gian hoa bai tap. Khi lam san pham thuc te,
+  can bam mat khau bang salt + hash va phan quyen truy cap du lieu o server.
+- BangLuong hien co du lieu khi quan ly them truc tiep trong SQL. Chuc nang lap bang luong
+  tu cham cong la phan mo rong tiep theo.
+- ConnectionString mac dinh dang dung SQL Server Express. Neu ban cai SQL Server 2014
+  voi instance khac, phai sua lai.

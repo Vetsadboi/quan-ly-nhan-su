@@ -1,0 +1,7 @@
+D:\do an co so nganh\QuanLyNhanSu_VS2015_SQL2014\QuanLyNhanSu\bin\Debug\QuanLyNhanSu.exe.config
+D:\do an co so nganh\QuanLyNhanSu_VS2015_SQL2014\QuanLyNhanSu\bin\Debug\QuanLyNhanSu.exe
+D:\do an co so nganh\QuanLyNhanSu_VS2015_SQL2014\QuanLyNhanSu\bin\Debug\QuanLyNhanSu.pdb
+D:\do an co so nganh\QuanLyNhanSu_VS2015_SQL2014\QuanLyNhanSu\obj\Debug\QuanLyNhanSu.csproj.AssemblyReference.cache
+D:\do an co so nganh\QuanLyNhanSu_VS2015_SQL2014\QuanLyNhanSu\obj\Debug\QuanLyNhanSu.csproj.CoreCompileInputs.cache
+D:\do an co so nganh\QuanLyNhanSu_VS2015_SQL2014\QuanLyNhanSu\obj\Debug\QuanLyNhanSu.exe
+D:\do an co so nganh\QuanLyNhanSu_VS2015_SQL2014\QuanLyNhanSu\obj\Debug\QuanLyNhanSu.pdb
